@@ -19,7 +19,7 @@
 ---
 
 > This repository hosts the public product overview, guides, and issue tracker for **CatalystHub** (no source code).
-> Visit the official website: **https://www.catalysthub.top**
+> **Currently in private beta with limited seats available** (rolling review). Visit the official website: **https://www.catalysthub.top**
 
 ## What Is CatalystHub
 
@@ -37,9 +37,9 @@ Swap underlying models or machines anytime while your files, memory, skills, and
 
 ![CatalystHub Agent Overview](./assets/06-agent-demo-overview.jpg)
 
-## Get Started
+## Get Started (Limited-Seat Beta)
 
-1. Sign up at **[https://www.catalysthub.top](https://www.catalysthub.top)** (invite code or quick application).
+1. Sign up at **[https://www.catalysthub.top](https://www.catalysthub.top)** (private beta is open to limited seats — enter an invite code or submit a short application for rolling review).
 2. Follow the built-in onboarding guide to pair your macOS, Windows, or Linux machine and connect any existing subscription or API key.
 3. Start assigning, reviewing, and scheduling tasks from web or mobile (PWA).
 

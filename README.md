@@ -19,7 +19,7 @@
 ---
 
 > 本仓库为 **CatalystHub 工作台** 的公开产品介绍、使用指南与反馈入口（不含项目源码）。
-> 访问官网了解更多或申请内测：**https://www.catalysthub.top**
+> **当前处于内测阶段，仅开放部分名额**（分批审核发放）。访问官网了解更多或提交申请：**https://www.catalysthub.top**
 
 ## 为什么做 CatalystHub
 
@@ -95,7 +95,7 @@
 
 支持 **macOS、Windows、Linux**，不强制海外订阅，手头有 Claude / Codex / Antigravity 订阅或任意主流国产 API Key 即可起步：
 
-1. **注册账号**：访问 [https://www.catalysthub.top](https://www.catalysthub.top) 用邮箱注册（有邀请码直接开通；无邀请码可提交简要使用场景申请审核）。
+1. **申请或注册账号**：当前内测仅开放部分名额。访问 [https://www.catalysthub.top](https://www.catalysthub.top) 用邮箱注册（有邀请码直接开通；无邀请码可填写使用场景提交申请，分批审核开通）。
 2. **按全屏引导绑定电脑**：登录后跟随「新手引导」完成 CLI 工具与客户端配对（首次约 20–30 分钟，也可直接交给电脑上已有的 Agent 代装）。
 3. **随时发起与精修**：在网页或手机新建 Agent 对话，指定执行电脑与引擎即可开始；关掉页面任务照常在电脑推进，完成后推送提醒。
 
@@ -103,7 +103,7 @@
 
 ## 内测申请与问题反馈
 
-当前处于小范围受控内测阶段，分批开放名额，同时支持小团队接入与企业版私有化定制：
+**当前内测仅开放部分名额**，按使用场景分批审核放行；同时支持小团队接入与企业版私有化定制：
 
 - **官网与完整介绍**：[https://www.catalysthub.top](https://www.catalysthub.top)
 - **功能建议与问题反馈**：欢迎在本仓库提交 [Issue](../../issues/new/choose)
