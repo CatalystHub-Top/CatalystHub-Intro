@@ -71,6 +71,13 @@ Swap underlying models or machines anytime while your files, memory, skills, and
 
 ![Four local directory security tiers](./assets/05-security.png)
 
+## Engine Credentials & Compliance Guidelines
+
+CatalystHub **does not host, share, proxy, or resell** any third-party model accounts or compute. Every CLI engine and API key runs locally on your own machine under your own credentials:
+
+- **Personal subscriptions for personal interactive use only**: Personal subscriptions logged in locally (such as Claude Code, Codex, or Antigravity) should only be used for your own interactive workflows across your devices, in accordance with each provider's Terms of Service.
+- **Pay-as-you-go API keys for group collaboration, unattended schedules, or external APIs**: When enabling group-chat `@mentions`, automated recurring jobs, or HTTP / SSE integrations on an independent agent, configure official pay-as-you-go API keys (or commercially licensed accounts) rather than sharing personal interactive subscriptions.
+
 ## Get Started (Limited-Seat Beta)
 
 1. Sign up at **[https://www.catalysthub.top](https://www.catalysthub.top)** (private beta is open to limited seats — enter an invite code or submit a short application for rolling review).
