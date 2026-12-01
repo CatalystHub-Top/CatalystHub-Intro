@@ -10,9 +10,9 @@
 
 <p align="center">
   <a href="https://www.catalysthub.top">官网入口</a> ·
-  <a href="https://www.catalysthub.top/demo">两分钟演示</a> ·
-  <a href="https://www.catalysthub.top/features">核心能力</a> ·
-  <a href="https://www.catalysthub.top/start">三步上手</a> ·
+  <a href="https://www.catalysthub.top/product/demo">宣传片与实景演示</a> ·
+  <a href="https://www.catalysthub.top/product/features">核心能力</a> ·
+  <a href="https://www.catalysthub.top/product/start">三步上手</a> ·
   <a href="./README.en.md">English</a>
 </p>
 
@@ -20,6 +20,20 @@
 
 > 本仓库为 **CatalystHub 工作台** 的公开产品介绍、使用指南与反馈入口（不含项目源码）。
 > **当前处于内测阶段，仅开放部分名额**（分批审核发放）。访问官网了解更多或提交申请：**https://www.catalysthub.top**
+
+## 宣传片与 3 分钟实景演示
+
+官网演示页提供两支支持章节跳转与手机横屏全屏播放的 1080p 视频——**2 分钟产品宣传片**讲清整体定位，**3 分 19 秒实景操作演示**（虚构公司数据、全程真实执行）完整跑完一次「本地资料与 Obsidian 起步 → 按需装 Skill 生成交互 HTML 研报 → 划选引用原地改稿 → 换模型续写并回写知识库 → 转发进群由同事 `@` 独立 Agent → 会话与群定时简报 → 对话调用与外部 HTTP SSE 接口」的全链路：
+
+<p align="center">
+  <a href="https://www.catalysthub.top/product/demo">
+    <img src="./assets/00-live-demo-cover.jpg" alt="点击观看 CatalystHub 宣传片与 3 分钟实景演示" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.catalysthub.top/product/demo"><strong>▶ 前往官网观看产品宣传片与 3 分钟实景演示（带章节目录）</strong></a>
+</p>
 
 ## 为什么做 CatalystHub
 
@@ -107,4 +121,4 @@
 
 - **官网与完整介绍**：[https://www.catalysthub.top](https://www.catalysthub.top)
 - **功能建议与问题反馈**：欢迎在本仓库提交 [Issue](../../issues/new/choose)
-- **在线免登录意见反馈**：[https://www.catalysthub.top/feedback](https://www.catalysthub.top/feedback)
+- **在线免登录意见反馈**：[https://www.catalysthub.top/product/feedback](https://www.catalysthub.top/product/feedback)
